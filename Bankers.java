@@ -6,20 +6,20 @@ class Bankers {
         int resources = 3;
 
         int allocation[][] = {
-                {0, 1, 0},
-                {2, 0, 0},
-                {3, 0, 2},
-                {0, 0, 1}
+                { 0, 1, 0 },
+                { 2, 0, 0 },
+                { 3, 0, 2 },
+                { 0, 0, 1 }
         };
 
         int max[][] = {
-                {7, 5, 3},
-                {3, 2, 2},
-                {9, 0, 2},
-                {2, 2, 2}
+                { 7, 5, 3 },
+                { 3, 2, 2 },
+                { 9, 0, 2 },
+                { 2, 2, 2 }
         };
 
-        int available[] = {3, 3, 2};
+        int available[] = { 3, 3, 2 };
 
         int need[][] = new int[processes][resources];
 

@@ -36,10 +36,9 @@ class Process implements Runnable {
     synchronized void receiveRequest(int fromId, int timestamp) {
         clock = Math.max(clock, timestamp) + 1;
 
-        boolean defer =
-                requestingCS &&
+        boolean defer = requestingCS &&
                 ((requestTimestamp < timestamp) ||
-                (requestTimestamp == timestamp && id < fromId));
+                        (requestTimestamp == timestamp && id < fromId));
 
         if (defer) {
             deferred.add(fromId);
@@ -62,7 +61,10 @@ class Process implements Runnable {
 
     void enterCS() {
         System.out.println("Process " + id + " ENTERING CS");
-        try { Thread.sleep(1000); } catch (InterruptedException ignored) {}
+        try {
+            Thread.sleep(1000);
+        } catch (InterruptedException ignored) {
+        }
         System.out.println("Process " + id + " EXITING CS");
     }
 
