@@ -1,12 +1,12 @@
 SR. No. Write a program to implement 
 
 1. IPC using socket programming
-2. Raymond tree based method
+2. Raymond tree based method .
 3. Distributed global averaging method
 4. Load balancing method .
 5. Bully algorithm .
 6. Group communication 
-7. Ricart Agrawala method
+7. Ricart Agrawala method .
 8. Bankers algorithm .
 9. Berkley method .
 10. Multithreading application .
